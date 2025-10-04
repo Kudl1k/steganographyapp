@@ -2,6 +2,13 @@
 
 Lightweight Android app for hiding and extracting data inside images using several LSB steganography algorithms.
 
+<div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:12px; align-items:start;">
+  <img src="screenshots/start.png" alt="Start" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+  <img src="screenshots/selected_image.png" alt="Selected image" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+  <img src="screenshots/file_size_check.png" alt="File size check" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+  <img src="screenshots/result_after_decoding_text.png" alt="Result after decoding text" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+  <img src="screenshots/result_after_decoding_file.png" alt="Result after decoding file" style="width:100%; height:auto; object-fit:cover; border-radius:6px;" />
+</div>
 
 ## Overview
 
